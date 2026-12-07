@@ -4,7 +4,8 @@
 
 10+ years of IT audit, data validation and documentation across Canada and Ghana. I make information trustworthy: classified, protected, quality-checked, and governed so that what a policy promises is what the system actually does.
 
-**Focus areas:** QA & testing · Cybersecurity · IAM · Information & data governance · Privacy · Risk & compliance
+**Focus areas:** Information & data governance · Privacy · Risk & compliance · Cybersecurity · IAM · QA & testing
+
 **Certifications:** Microsoft Certified: Identity and Access Administrator Associate (SC-300) · HIPAA Compliance Training · CompTIA Security+ (exam Dec 2026)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Wisdom%20Djam-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wisdom-djam-680711266)
