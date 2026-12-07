@@ -36,6 +36,7 @@
 
 | Project | What it shows |
 |---|---|
+| [CloudMed: Zero Trust AWS security architecture](https://github.com/wisdomdjam-jpg/cloudmed-zero-trust-aws-architecture) 🟡 *in progress* | Team lead (ITC 6630): data classification, PHIPA/PIPEDA/HIPAA/PCI DSS scope, Canadian data residency, Zero Trust design |
 | [Microsoft Entra IAM & Zero Trust lab](https://github.com/wisdomdjam-jpg/microsoft-entra-iam-zero-trust-lab) | Access reviews, joiner-mover-leaver, least privilege, audit evidence |
 | [AWS secure medical SaaS architecture](https://github.com/wisdomdjam-jpg/aws-secure-medical-saas-architecture) | Cloud security architecture for healthcare data |
 | [Task manager (vanilla JS)](https://github.com/wisdomdjam-jpg/-task-manager-vanilla-js) | Web application development in JavaScript |
